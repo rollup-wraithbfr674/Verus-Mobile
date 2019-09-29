@@ -52,13 +52,6 @@ class SettingsMenus extends Component {
         pressColor: 'rgba(255, 255, 255, 0.16)',
         screen: "WalletSettings"
       },
-      /*{
-        key: "settings-general",
-        icon: "book",
-        label: "General",
-        barColor: "#EDAE49",
-        pressColor: 'rgba(255, 255, 255, 0.16)',
-      },*/
       {
         key: "settings-info",
         icon: "info",
