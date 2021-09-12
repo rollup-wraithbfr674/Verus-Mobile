@@ -7,7 +7,13 @@ import { getConversionPaths } from "../../../../utils/api/routers/getConversionP
 import { preflightConversion } from "../../../../utils/api/routers/preflightConversion";
 import { USD } from "../../../../utils/constants/currencies";
 import { API_CONVERT, API_GET_BALANCES, API_GET_FIATPRICE, API_SEND, DLIGHT_PRIVATE } from "../../../../utils/constants/intervalConstants";
-import { SEND_MODAL_AMOUNT_FIELD, SEND_MODAL_FORM_STEP_CONFIRM, SEND_MODAL_FROM_CURRENCY_FIELD, SEND_MODAL_TO_ADDRESS_FIELD, SEND_MODAL_TO_CURRENCY_FIELD } from "../../../../utils/constants/sendModal";
+import {
+  SEND_MODAL_AMOUNT_FIELD,
+  SEND_MODAL_FORM_STEP_CONFIRM,
+  SEND_MODAL_FROM_CURRENCY_FIELD,
+  SEND_MODAL_TO_ADDRESS_FIELD,
+  SEND_MODAL_TO_CURRENCY_FIELD,
+} from "../../../../utils/constants/sendModal";
 import { ConversionSendFormRender } from "./ConversionSendForm.render"
 
 class ConversionSendForm extends Component {
