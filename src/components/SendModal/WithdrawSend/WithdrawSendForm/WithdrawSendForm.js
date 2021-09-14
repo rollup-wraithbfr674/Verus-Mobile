@@ -173,11 +173,10 @@ class WithdrawSendForm extends Component {
 
   async fetchConversionPaths() {
     await this.setLocalLoading(true);
+    const { data } = this.props.sendModal
+    const destination = data[SEND_MODAL_DESTINATION_FIELD]
 
     try {
-      const { data } = this.props.sendModal
-      const destination = data[SEND_MODAL_DESTINATION_FIELD]
-
       this.setState({ conversionPaths: destination.currencies });
       await this.setLocalLoading(false);
     } catch (e) {
