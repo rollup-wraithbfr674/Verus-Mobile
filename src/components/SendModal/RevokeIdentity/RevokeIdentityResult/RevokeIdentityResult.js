@@ -2,7 +2,7 @@ import {useEffect, useState} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 import {closeSendModal} from '../../../../actions/actions/sendModal/dispatchers/sendModal';
 import { RevokeIdentityResultRender } from './RevokeIdentityResult.render';
-import { SEND_MODAL_REVOCATION_COMPLETE, SEND_MODAL_SYSTEM_ID } from '../../../../utils/constants/sendModal';
+import { SEND_MODAL_REVOKE_RECOVER_COMPLETE, SEND_MODAL_SYSTEM_ID } from '../../../../utils/constants/sendModal';
 import { CoinDirectory } from '../../../../utils/CoinData/CoinDirectory';
 import { explorers } from '../../../../utils/CoinData/CoinData';
 import { openUrl } from '../../../../utils/linking';
@@ -23,7 +23,7 @@ const RevokeIdentityResult = (props) => {
 
   const finishSend = async () => {
     await props.updateSendFormData(
-      SEND_MODAL_REVOCATION_COMPLETE,
+      SEND_MODAL_REVOKE_RECOVER_COMPLETE,
       true,
     );
     closeSendModal()
